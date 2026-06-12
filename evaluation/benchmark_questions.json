@@ -1,0 +1,81 @@
+{
+  "benchmark_version": "1.0",
+  "total_questions": 50,
+  "domains": {
+    "artificial_intelligence": {
+      "id": "AI",
+      "questions": [
+        {"id": "AI-01", "text": "What is retrieval-augmented generation and how does it reduce hallucination in large language models?"},
+        {"id": "AI-02", "text": "What are the architectural differences between BERT and GPT transformer models?"},
+        {"id": "AI-03", "text": "How does the self-attention mechanism compute relevance between tokens in a transformer?"},
+        {"id": "AI-04", "text": "What techniques are commonly used to fine-tune large language models with limited labelled data?"},
+        {"id": "AI-05", "text": "What is the role of dense embeddings in semantic search and information retrieval systems?"},
+        {"id": "AI-06", "text": "How do knowledge graphs augment the reasoning capabilities of large language models?"},
+        {"id": "AI-07", "text": "What are the primary causes of factual hallucination in autoregressive language models?"},
+        {"id": "AI-08", "text": "How does reinforcement learning from human feedback (RLHF) improve the alignment of language model outputs?"},
+        {"id": "AI-09", "text": "What distinguishes zero-shot, one-shot, and few-shot prompting strategies in language model inference?"},
+        {"id": "AI-10", "text": "How do approximate nearest-neighbour algorithms enable efficient similarity search in high-dimensional vector databases?"}
+      ]
+    },
+    "computer_networks": {
+      "id": "NET",
+      "questions": [
+        {"id": "NET-01", "text": "What are the fundamental differences between TCP and UDP transport-layer protocols?"},
+        {"id": "NET-02", "text": "How does the Border Gateway Protocol (BGP) manage inter-domain routing across the internet?"},
+        {"id": "NET-03", "text": "What are the core principles of software-defined networking and how do they differ from traditional network architectures?"},
+        {"id": "NET-04", "text": "How does the TLS handshake protocol establish a secure HTTPS connection?"},
+        {"id": "NET-05", "text": "What is the role of the Domain Name System (DNS) in internet infrastructure and name resolution?"},
+        {"id": "NET-06", "text": "How do Content Delivery Networks (CDNs) improve web application performance and reduce latency?"},
+        {"id": "NET-07", "text": "What are the key differences between IPv4 and IPv6 addressing and why was IPv6 designed?"},
+        {"id": "NET-08", "text": "How do stateful firewalls and intrusion detection systems work together to secure networks?"},
+        {"id": "NET-09", "text": "What is Network Function Virtualisation (NFV) and what advantages does it offer over dedicated hardware appliances?"},
+        {"id": "NET-10", "text": "How does the 5G network architecture differ from 4G LTE in terms of latency, throughput, and core design?"}
+      ]
+    },
+    "database_systems": {
+      "id": "DB",
+      "questions": [
+        {"id": "DB-01", "text": "What are the ACID properties of database transactions and why are they important for data integrity?"},
+        {"id": "DB-02", "text": "How do B-tree and hash indexes improve query performance in relational databases?"},
+        {"id": "DB-03", "text": "What are the fundamental differences between relational (SQL) and document-oriented (NoSQL) databases?"},
+        {"id": "DB-04", "text": "How does horizontal sharding distribute data across multiple database nodes to achieve scalability?"},
+        {"id": "DB-05", "text": "What is database normalisation, what normal forms exist, and why is it important?"},
+        {"id": "DB-06", "text": "How do distributed databases address the trade-offs described by the CAP theorem?"},
+        {"id": "DB-07", "text": "What advantages does columnar storage offer for analytical (OLAP) workloads compared to row storage?"},
+        {"id": "DB-08", "text": "How does Redis operate as an in-memory data store and what caching patterns does it support?"},
+        {"id": "DB-09", "text": "What are the key differences between OLTP and OLAP database systems in terms of design and workload characteristics?"},
+        {"id": "DB-10", "text": "How do graph databases model connected data and what query languages do they use?"}
+      ]
+    },
+    "software_engineering": {
+      "id": "SE",
+      "questions": [
+        {"id": "SE-01", "text": "What are the key architectural principles of microservices and how do they differ from monolithic applications?"},
+        {"id": "SE-02", "text": "How does containerisation with Docker isolate application environments and simplify deployment?"},
+        {"id": "SE-03", "text": "What are the stages of a CI/CD pipeline and how do they automate software delivery?"},
+        {"id": "SE-04", "text": "How do common design patterns such as Observer, Strategy, and Factory solve recurring engineering problems?"},
+        {"id": "SE-05", "text": "What is the role of distributed version control systems such as Git in collaborative software development?"},
+        {"id": "SE-06", "text": "How does test-driven development (TDD) influence software design and what is the red-green-refactor cycle?"},
+        {"id": "SE-07", "text": "What are the principal differences between Agile and Waterfall software development methodologies?"},
+        {"id": "SE-08", "text": "How does the REST architectural style define stateless client-server communication for web services?"},
+        {"id": "SE-09", "text": "What is technical debt, how does it accumulate, and what strategies are used to manage it?"},
+        {"id": "SE-10", "text": "How does the twelve-factor app methodology guide the design of portable, cloud-native applications?"}
+      ]
+    },
+    "cybersecurity": {
+      "id": "CS",
+      "questions": [
+        {"id": "CS-01", "text": "What are the main types of SQL injection attacks and how can they be prevented?"},
+        {"id": "CS-02", "text": "How does Public Key Infrastructure (PKI) enable the issuance and verification of digital certificates?"},
+        {"id": "CS-03", "text": "What are the differences between symmetric and asymmetric encryption algorithms and their respective use cases?"},
+        {"id": "CS-04", "text": "What makes zero-day vulnerabilities particularly dangerous and how do organisations respond to them?"},
+        {"id": "CS-05", "text": "What are the guiding principles of zero-trust security architecture and how does it differ from perimeter-based security?"},
+        {"id": "CS-06", "text": "How does multi-factor authentication (MFA) prevent unauthorised account access?"},
+        {"id": "CS-07", "text": "What is penetration testing and what methodologies are used to systematically assess system vulnerabilities?"},
+        {"id": "CS-08", "text": "How does a man-in-the-middle attack intercept and potentially alter communications between two parties?"},
+        {"id": "CS-09", "text": "What are the primary techniques used in social engineering attacks and how can organisations defend against them?"},
+        {"id": "CS-10", "text": "How does blockchain technology use cryptographic hashing and distributed consensus to ensure data integrity?"}
+      ]
+    }
+  }
+}
